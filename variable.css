@@ -1,0 +1,27 @@
+/* Variables en archivo separado (Modo Claro por defecto) */
+:root {
+  --fondo: #f4f4f6;
+  --tarjeta: #ffffff;
+  --tarjeta-destacada: #e8edff;
+  --texto: #18181b;
+  --texto-suave: #52525b;
+  --borde: #dcdce2;
+  --acento: #3b5bdb;
+
+  --fuente: "Inter", sans-serif;
+  --radio: 14px;
+  --espacio: 16px;
+}
+
+/* Media query para Modo Oscuro usando las mismas variables */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fondo: #111216;
+    --tarjeta: #1b1d24;
+    --tarjeta-destacada: #22293d;
+    --texto: #f4f4f5;
+    --texto-suave: #a1a1aa;
+    --borde: #2e323d;
+    --acento: #748ffc;
+  }
+}

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diseño Bento Sencillo</title>
+
+  <!-- Fuente de Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="variable.css" rel="stylesheet">
+
+  <!-- CSS principal (importa variables.css) -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="cabecera">
+    <h1>Diseño Bento con CSS Grid</h1>
+    <p>Grid de 2 niveles, media query en 700px, variables externas y modo claro/oscuro.</p>
+  </header>
+
+  <!-- NIVEL 1 DE GRID: 3 columnas (>= 700px) / 1 columna (< 700px) -->
+  <main class="grid-principal">
+
+    <!-- COLUMNA 1 -->
+    <section class="subgrid">
+      <!-- Celda que ocupa 2 filas -->
+      <article class="caja dos-filas destacada">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=80" alt="Hardware tecnológico">
+        <div class="texto">
+          <h2>2 Filas</h2>
+          <p>Esta celda ocupa dos filas de alto usando <code>grid-row: span 2</code>.</p>
+        </div>
+      </article>
+
+      <!-- Celda de 1 unidad -->
+      <article class="caja">
+        <div class="texto">
+          <h3>1 Unidad</h3>
+          <p>Celda normal de una fila y una columna.</p>
+        </div>
+      </article>
+
+      <!-- Celda de 1 unidad -->
+      <article class="caja">
+        <div class="texto">
+          <h3>1 Unidad</h3>
+          <p>Celda normal con colores por variables.</p>
+        </div>
+      </article>
+
+      <!-- Celda que ocupa toda la fila -->
+      <article class="caja fila-completa">
+        <div class="texto">
+          <h3>Fila completa</h3>
+          <p>Ocupa todas las columnas de su fila con <code>grid-column: 1 / -1</code>.</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- COLUMNA 2 -->
+    <section class="subgrid">
+      <!-- Celda que ocupa toda la fila -->
+      <article class="caja fila-completa">
+        <div class="texto">
+          <h2>Fila completa</h2>
+          <p>Se extiende por todo el ancho del segundo nivel de grid.</p>
+        </div>
+      </article>
+
+      <!-- Celda de 1 unidad -->
+      <article class="caja">
+        <div class="texto">
+          <h3>1 Unidad</h3>
+          <p>Bloque compacto.</p>
+        </div>
+      </article>
+
+      <!-- Celda que ocupa 2 filas -->
+      <article class="caja dos-filas">
+        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=700&q=80" alt="Código CSS en pantalla">
+        <div class="texto">
+          <h3>2 Filas</h3>
+          <p>Tarjeta vertical con imagen y texto.</p>
+        </div>
+      </article>
+
+      <!-- Celda de 1 unidad -->
+      <article class="caja">
+        <div class="texto">
+          <h3>1 Unidad</h3>
+          <p>Efecto suave al pasar el ratón.</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- COLUMNA 3 -->
+    <section class="subgrid">
+      <!-- Celda de 1 unidad -->
+      <article class="caja">
+        <div class="texto">
+          <h3>1 Unidad</h3>
+          <p>Separación con <code>gap</code>.</p>
+        </div>
+      </article>
+
+      <!-- Celda de 1 unidad -->
+      <article class="caja">
+        <div class="texto">
+          <h3>1 Unidad</h3>
+          <p>Adaptable a móvil.</p>
+        </div>
+      </article>
+
+      <!-- Celda que ocupa 2 filas -->
+      <article class="caja dos-filas">
+        <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=700&q=80" alt="Escritorio de diseño">
+        <div class="texto">
+          <h3>2 Filas</h3>
+          <p>Mantiene la estética Bento equilibrada.</p>
+        </div>
+      </article>
+
+      <!-- Celda que ocupa toda la fila -->
+      <article class="caja fila-completa">
+        <div class="texto">
+          <h3>Fila completa</h3>
+          <p>Cierre de la tercera columna del grid.</p>
+        </div>
+      </article>
+    </section>
+
+  </main>
+</body>
+</html>
